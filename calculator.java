@@ -4,14 +4,14 @@ public class calculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        // Taking two numbers as input
+        
         System.out.print("Enter first number: ");
         double num1 = sc.nextDouble();
 
         System.out.print("Enter second number: ");
         double num2 = sc.nextDouble();
 
-        // Displaying menu
+       
         System.out.println("Choose an operation: ");
         System.out.println("1. Addition (+)");
         System.out.println("2. Subtraction (-)");
@@ -51,3 +51,4 @@ public class calculator {
         sc.close();
     }
 }
+
